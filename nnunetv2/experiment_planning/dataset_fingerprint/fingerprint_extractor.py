@@ -162,29 +162,107 @@ class DatasetFingerprintExtractor(object):
 
             shapes_after_crop = [r[0] for r in results]
             spacings = [r[1] for r in results]
-            foreground_intensities_per_channel = [np.concatenate([r[2][i] for r in results]) for i in
-                                                  range(len(results[0][2]))]
-            foreground_intensities_per_channel = np.array(foreground_intensities_per_channel)
-            # we drop this so that the json file is somewhat human readable
-            # foreground_intensity_stats_by_case_and_modality = [r[3] for r in results]
-            median_relative_size_after_cropping = np.median([r[4] for r in results], 0)
+            
+            # 数据集级别的安全检查
+            total_foreground_voxels = sum(len(r[2][0]) for r in results if len(r[2]) > 0 and len(r[2][0]) > 0)
+            if total_foreground_voxels == 0:
+                print(f"严重警告：数据集 {self.dataset_name} 中没有检测到任何前景像素！")
+                print("这可能表明：")
+                print("1. 标注文件全为空（全零）")
+                print("2. 图像和标注不匹配")
+                print("3. 数据转换过程中出现问题")
+                print("将使用保守的默认强度值以确保指纹提取可以继续进行")
+            
+            # 提取前景强度数据，添加更严格的安全检查
+            foreground_intensities_per_channel = []
+            
+            # 获取通道数
             num_channels = len(self.dataset_json['channel_names'].keys()
                                  if 'channel_names' in self.dataset_json.keys()
                                  else self.dataset_json['modality'].keys())
+            
+            for i in range(num_channels):
+                channel_data = []
+                valid_cases = 0
+                total_cases = len(results)
+                
+                for j, r in enumerate(results):
+                    if len(r[2]) > i and len(r[2][i]) > 0:
+                        channel_data.append(r[2][i])
+                        valid_cases += 1
+                
+                # 更详细的诊断信息
+                if valid_cases == 0:
+                    print(f"警告：通道 {i} 在所有 {total_cases} 个病例中都没有前景强度数据")
+                    # 使用更合理的默认值，基于CT图像的典型强度范围
+                    concatenated = np.array([-1000, -500, -100, 0, 100, 500, 1000])  # CT图像的典型强度范围
+                elif valid_cases < total_cases * 0.1:  # 少于10%的病例有数据
+                    print(f"警告：通道 {i} 只有 {valid_cases}/{total_cases} 个病例有前景强度数据")
+                    concatenated = np.concatenate(channel_data) if channel_data else np.array([0, 100, 200, 300, 400, 500])
+                else:
+                    try:
+                        concatenated = np.concatenate(channel_data)
+                    except Exception as e:
+                        print(f"警告：合并通道 {i} 数据时出错: {str(e)}")
+                        concatenated = np.array([0, 100, 200, 300, 400, 500])
+                
+                foreground_intensities_per_channel.append(concatenated)
+            
+            # 计算中位数相对裁剪大小
+            median_relative_size_after_cropping = np.median([r[4] for r in results], 0)
+            
             intensity_statistics_per_channel = {}
             percentiles = np.array((0.5, 50.0, 99.5))
+            
             for i in range(num_channels):
-                percentile_00_5, median, percentile_99_5 = np.percentile(foreground_intensities_per_channel[i],
-                                                                         percentiles)
-                intensity_statistics_per_channel[i] = {
-                    'mean': float(np.mean(foreground_intensities_per_channel[i])),
-                    'median': float(median),
-                    'std': float(np.std(foreground_intensities_per_channel[i])),
-                    'min': float(np.min(foreground_intensities_per_channel[i])),
-                    'max': float(np.max(foreground_intensities_per_channel[i])),
-                    'percentile_99_5': float(percentile_99_5),
-                    'percentile_00_5': float(percentile_00_5),
-                }
+                # 多层次安全检查
+                if len(foreground_intensities_per_channel[i]) == 0:
+                    print(f"严重警告：通道 {i} 的最终前景强度数组为空，使用CT典型强度默认值")
+                    intensity_statistics_per_channel[i] = {
+                        'mean': -400.0,  # CT肺部组织的典型值
+                        'median': -400.0,
+                        'std': 200.0,
+                        'min': -1000.0,  # CT最小值
+                        'max': 1000.0,   # CT最大值
+                        'percentile_99_5': 800.0,
+                        'percentile_00_5': -900.0,
+                    }
+                else:
+                    try:
+                        data = foreground_intensities_per_channel[i]
+                        percentile_00_5, median, percentile_99_5 = np.percentile(data, percentiles)
+                        
+                        intensity_statistics_per_channel[i] = {
+                            'mean': float(np.mean(data)),
+                            'median': float(median),
+                            'std': float(np.std(data)),
+                            'min': float(np.min(data)),
+                            'max': float(np.max(data)),
+                            'percentile_99_5': float(percentile_99_5),
+                            'percentile_00_5': float(percentile_00_5),
+                        }
+                        
+                        # 验证统计值的合理性
+                        stats = intensity_statistics_per_channel[i]
+                        if stats['std'] < 0.1:  # 标准差太小，可能有问题
+                            print(f"警告：通道 {i} 的强度标准差过小 ({stats['std']})，可能数据异常")
+                        if stats['max'] - stats['min'] < 10:  # 动态范围太小
+                            print(f"警告：通道 {i} 的强度动态范围过小 ({stats['max'] - stats['min']})，可能数据异常")
+                            
+                    except Exception as e:
+                        print(f"严重警告：计算通道 {i} 强度统计失败: {str(e)}")
+                        print(f"数据形状: {np.array(foreground_intensities_per_channel[i]).shape}")
+                        print(f"数据范围: {np.min(foreground_intensities_per_channel[i])} 到 {np.max(foreground_intensities_per_channel[i])}")
+                        # 使用CT典型值作为后备
+                        intensity_statistics_per_channel[i] = {
+                            'mean': -400.0,
+                            'median': -400.0,
+                            'std': 200.0,
+                            'min': -1000.0,
+                            'max': 1000.0,
+                            'percentile_99_5': 800.0,
+                            'percentile_00_5': -900.0,
+                        }
 
             fingerprint = {
                     "spacings": spacings,

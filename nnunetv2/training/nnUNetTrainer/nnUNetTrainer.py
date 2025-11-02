@@ -1111,7 +1111,15 @@ class nnUNetTrainer(object):
         else:
             loss_here = np.mean(outputs_collated['loss'])
 
-        global_dc_per_class = [i for i in [2 * i / (2 * i + j + k) for i, j, k in zip(tp, fp, fn)]]
+        # 计算Dice系数，处理分母为零的情况，与评估阶段保持一致
+        global_dc_per_class = []
+        for i, j, k in zip(tp, fp, fn):
+            denominator = 2 * i + j + k
+            if denominator == 0:
+                # 当分母为零时，设置Dice为nan（与评估阶段的compute_metrics函数保持一致）
+                global_dc_per_class.append(np.nan)
+            else:
+                global_dc_per_class.append(2 * i / denominator)
         mean_fg_dice = np.nanmean(global_dc_per_class)
         self.logger.log('mean_fg_dice', mean_fg_dice, self.current_epoch)
         self.logger.log('dice_per_class_or_region', global_dc_per_class, self.current_epoch)

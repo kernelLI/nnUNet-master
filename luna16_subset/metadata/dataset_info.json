@@ -1,0 +1,12 @@
+{
+  "name": "LUNA16 Subset",
+  "description": "Lung Nodule Analysis 2021 - First 100 samples",
+  "total_patients": 100,
+  "subset0_patients": 50,
+  "subset1_patients": 50,
+  "modality": "CT",
+  "body_part": "Lung",
+  "task": "Pulmonary nodule detection and segmentation",
+  "format": "DICOM",
+  "note": "This is a sample dataset for testing purposes. For real data, please download from official sources."
+}

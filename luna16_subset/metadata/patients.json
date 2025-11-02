@@ -1,0 +1,902 @@
+[
+  {
+    "PatientID": "LIDC-IDRI-0001",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-01",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 101,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0002",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-02",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 102,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0003",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-03",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 103,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0004",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-04",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 104,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0005",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-05",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 105,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0006",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-06",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 106,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0007",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-07",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 107,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0008",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-08",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 108,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0009",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-09",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 109,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0010",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-10",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 110,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0011",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-11",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 111,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0012",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-12",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 112,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0013",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-13",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 113,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0014",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-14",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 114,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0015",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-15",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 115,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0016",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-16",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 116,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0017",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-17",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 117,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0018",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-18",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 118,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0019",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-19",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 119,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0020",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-20",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 120,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0021",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-21",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 121,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0022",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-22",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 122,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0023",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-23",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 123,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0024",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-24",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 124,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0025",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-25",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 125,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0026",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-26",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 126,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0027",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-27",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 127,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0028",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-28",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 128,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0029",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-29",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 129,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0030",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-30",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 130,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0031",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-31",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 131,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0032",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-32",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 132,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0033",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-33",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 133,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0034",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-34",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 134,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0035",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-35",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 135,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0036",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-36",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 136,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0037",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-37",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 137,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0038",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-38",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 138,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0039",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-39",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 139,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0040",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-40",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 140,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0041",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-41",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 141,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0042",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-42",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 142,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0043",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-43",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 143,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0044",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-44",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 144,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0045",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-45",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 145,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0046",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-46",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 146,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0047",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-47",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 147,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0048",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-48",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 148,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0049",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-49",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 149,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0050",
+    "Subset": "subset0",
+    "StudyDate": "2023-01-50",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 100,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0051",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-51",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 101,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0052",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-52",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 102,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0053",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-53",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 103,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0054",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-54",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 104,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0055",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-55",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 105,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0056",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-56",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 106,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0057",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-57",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 107,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0058",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-58",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 108,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0059",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-59",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 109,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0060",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-60",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 110,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0061",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-61",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 111,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0062",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-62",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 112,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0063",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-63",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 113,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0064",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-64",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 114,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0065",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-65",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 115,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0066",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-66",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 116,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0067",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-67",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 117,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0068",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-68",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 118,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0069",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-69",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 119,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0070",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-70",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 120,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0071",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-71",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 121,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0072",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-72",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 122,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0073",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-73",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 123,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0074",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-74",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 124,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0075",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-75",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 125,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0076",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-76",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 126,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0077",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-77",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 127,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0078",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-78",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 128,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0079",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-79",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 129,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0080",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-80",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 130,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0081",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-81",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 131,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0082",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-82",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 132,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0083",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-83",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 133,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0084",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-84",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 134,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0085",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-85",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 135,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0086",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-86",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 136,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0087",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-87",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 137,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0088",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-88",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 138,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0089",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-89",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 139,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0090",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-90",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 140,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0091",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-91",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 141,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0092",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-92",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 142,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0093",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-93",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 143,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0094",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-94",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 144,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0095",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-95",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 145,
+    "NoduleCount": 1
+  },
+  {
+    "PatientID": "LIDC-IDRI-0096",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-96",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 146,
+    "NoduleCount": 2
+  },
+  {
+    "PatientID": "LIDC-IDRI-0097",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-97",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 147,
+    "NoduleCount": 3
+  },
+  {
+    "PatientID": "LIDC-IDRI-0098",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-98",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 148,
+    "NoduleCount": 4
+  },
+  {
+    "PatientID": "LIDC-IDRI-0099",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-99",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 149,
+    "NoduleCount": 5
+  },
+  {
+    "PatientID": "LIDC-IDRI-0100",
+    "Subset": "subset1",
+    "StudyDate": "2023-01-100",
+    "Modality": "CT",
+    "BodyPart": "LUNG",
+    "SliceCount": 100,
+    "NoduleCount": 1
+  }
+]

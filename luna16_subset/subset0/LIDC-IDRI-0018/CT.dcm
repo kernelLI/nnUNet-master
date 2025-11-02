@@ -1,0 +1,8 @@
+
+# Mock DICOM file for LIDC-IDRI-0018
+Patient ID: LIDC-IDRI-0018
+Study Date: 2023-01-18
+Modality: CT
+Body Part: LUNG
+Slice Thickness: 1.25mm
+Pixel Spacing: 0.7mm x 0.7mm

@@ -1,0 +1,413 @@
+{
+  "channel_names": {
+    "0": "CT"
+  },
+  "labels": {
+    "background": 0,
+    "nodule": 1
+  },
+  "numTraining": 100,
+  "file_ending": ".nii.gz",
+  "training": [
+    {
+      "image": "./imagesTr/LIDC-IDRI-0001.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0001.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0002.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0002.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0003.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0003.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0004.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0004.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0005.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0005.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0006.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0006.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0007.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0007.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0008.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0008.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0009.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0009.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0010.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0010.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0011.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0011.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0012.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0012.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0013.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0013.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0014.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0014.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0015.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0015.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0016.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0016.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0017.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0017.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0018.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0018.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0019.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0019.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0020.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0020.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0021.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0021.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0022.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0022.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0023.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0023.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0024.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0024.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0025.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0025.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0026.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0026.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0027.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0027.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0028.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0028.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0029.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0029.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0030.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0030.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0031.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0031.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0032.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0032.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0033.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0033.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0034.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0034.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0035.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0035.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0036.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0036.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0037.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0037.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0038.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0038.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0039.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0039.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0040.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0040.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0041.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0041.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0042.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0042.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0043.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0043.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0044.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0044.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0045.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0045.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0046.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0046.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0047.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0047.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0048.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0048.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0049.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0049.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0050.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0050.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0051.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0051.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0052.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0052.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0053.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0053.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0054.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0054.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0055.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0055.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0056.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0056.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0057.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0057.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0058.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0058.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0059.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0059.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0060.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0060.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0061.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0061.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0062.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0062.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0063.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0063.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0064.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0064.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0065.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0065.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0066.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0066.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0067.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0067.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0068.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0068.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0069.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0069.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0070.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0070.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0071.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0071.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0072.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0072.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0073.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0073.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0074.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0074.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0075.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0075.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0076.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0076.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0077.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0077.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0078.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0078.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0079.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0079.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0080.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0080.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0081.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0081.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0082.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0082.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0083.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0083.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0084.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0084.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0085.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0085.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0086.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0086.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0087.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0087.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0088.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0088.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0089.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0089.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0090.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0090.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0091.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0091.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0092.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0092.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0093.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0093.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0094.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0094.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0095.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0095.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0096.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0096.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0097.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0097.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0098.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0098.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0099.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0099.nii.gz"
+    },
+    {
+      "image": "./imagesTr/LIDC-IDRI-0100.nii.gz",
+      "label": "./labelsTr/LIDC-IDRI-0100.nii.gz"
+    }
+  ]
+}
